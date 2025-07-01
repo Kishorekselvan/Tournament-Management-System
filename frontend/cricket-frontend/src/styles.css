@@ -1,0 +1,14 @@
+/* src/styles.css */
+.custom-card {
+    background-color: #f0f8ff; /* Light blue background */
+    border: 2px solid #007bff; /* Blue border */
+  }
+  
+  .custom-card-title {
+    color: #ff6347; /* Tomato red */
+  }
+  
+  .custom-card-text {
+    color: #2f4f4f; /* Dark slate gray */
+  }
+  

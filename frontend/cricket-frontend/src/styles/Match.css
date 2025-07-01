@@ -1,0 +1,18 @@
+.match-container {
+    padding: 20px;
+    background-color: #f4f4f4;
+  }
+  
+  .match-container ul {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  .match-container li {
+    padding: 10px;
+    background: white;
+    margin-bottom: 8px;
+    border-radius: 5px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+  }
+  

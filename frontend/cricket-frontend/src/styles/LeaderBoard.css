@@ -1,0 +1,207 @@
+/* Leaderboard.css */
+
+.leaderboard-container {
+    position: fixed;
+    top: 70px; /* Below navbar */
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, #f5f9ff 0%, #e6f1ff 100%);
+    padding: 40px;
+    overflow-y: auto;
+    z-index: 50;
+  }
+  
+  .leaderboard-container h2 {
+    color: #1a5276;
+    font-size: 36px;
+    margin-bottom: 40px;
+    padding-bottom: 15px;
+    border-bottom: 3px solid #3498db;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+  
+  /* Leaderboard Table - Full Screen */
+  .leaderboard-table {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: white;
+    box-shadow: 0 10px 30px rgba(52, 152, 219, 0.2);
+    border-radius: 12px;
+    overflow: hidden;
+  }
+  
+  .leaderboard-table thead {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+  
+  .leaderboard-table th {
+    background: linear-gradient(to right, #1a5276, #2980b9);
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-weight: 700;
+    font-size: 18px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  
+  .leaderboard-table td {
+    padding: 18px;
+    border-bottom: 1px solid #e6f2ff;
+    color: #2c3e50;
+    font-size: 16px;
+    text-align: center;
+    transition: all 0.2s ease;
+  }
+  
+  .leaderboard-table tr:nth-child(even) {
+    background-color: #f9fcff;
+  }
+  
+  .leaderboard-table tr:hover td {
+    background-color: #e6f2ff;
+    transform: scale(1.02);
+    box-shadow: 0 4px 8px rgba(52, 152, 219, 0.1);
+  }
+  
+  /* Podium Styling */
+  .leaderboard-table tr:first-child {
+    background-color: rgba(253, 215, 0, 0.1);
+  }
+  
+  .leaderboard-table tr:nth-child(2) {
+    background-color: rgba(192, 192, 192, 0.1);
+  }
+  
+  .leaderboard-table tr:nth-child(3) {
+    background-color: rgba(205, 127, 50, 0.1);
+  }
+  
+  .leaderboard-table tr:first-child td {
+    font-weight: 700;
+    color: #1a5276;
+    font-size: 17px;
+  }
+  
+  .leaderboard-table tr:nth-child(2) td,
+  .leaderboard-table tr:nth-child(3) td {
+    font-weight: 600;
+  }
+  
+  /* Medal Badges */
+  .leaderboard-table td:first-child {
+    position: relative;
+    font-weight: bold;
+  }
+  
+  .leaderboard-table tr:first-child td:first-child::before {
+    content: "🟢";
+    position: absolute;
+    left: 15px;
+    font-size: 24px;
+  }
+  
+  .leaderboard-table tr:nth-child(2) td:first-child::before {
+    content: "🟢";
+    position: absolute;
+    left: 15px;
+    font-size: 24px;
+  }
+  
+  .leaderboard-table tr:nth-child(3) td:first-child::before {
+    content: "🟢";
+    position: absolute;
+    left: 15px;
+    font-size: 24px;
+  }
+  .leaderboard-table tr:nth-child(4) td:first-child::before {
+    content: "🟢";
+    position: absolute;
+    left: 15px;
+    font-size: 24px;
+  }
+  
+  /* Team Name Highlight */
+  .leaderboard-table td:nth-child(2) {
+    font-weight: 600;
+    color: #1a5276;
+    text-align: left;
+    padding-left: 50px;
+  }
+  
+  /* Points Highlight */
+  .leaderboard-table td:last-child {
+    font-weight: 700;
+    color: #2980b9;
+    font-size: 18px;
+  }
+  
+  /* Responsive Adjustments */
+  @media (max-width: 1200px) {
+    .leaderboard-container {
+      padding: 30px;
+    }
+  }
+  
+  @media (max-width: 992px) {
+    .leaderboard-table th,
+    .leaderboard-table td {
+      padding: 15px 10px;
+      font-size: 15px;
+    }
+    
+    .leaderboard-table td:nth-child(2) {
+      padding-left: 40px;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .leaderboard-container {
+      padding: 20px 15px;
+    }
+    
+    .leaderboard-container h2 {
+      font-size: 30px;
+      margin-bottom: 30px;
+    }
+    
+    .leaderboard-table {
+      display: block;
+      overflow-x: auto;
+    }
+    
+    .leaderboard-table td:nth-child(2) {
+      padding-left: 35px;
+    }
+    
+    .leaderboard-table tr:first-child td:first-child::before,
+    .leaderboard-table tr:nth-child(2) td:first-child::before,
+    .leaderboard-table tr:nth-child(3) td:first-child::before {
+      left: 10px;
+      font-size: 20px;
+    }
+  }
+  
+  @media (max-width: 576px) {
+    .leaderboard-container h2 {
+      font-size: 26px;
+    }
+    
+    .leaderboard-table th,
+    .leaderboard-table td {
+      padding: 12px 8px;
+      font-size: 14px;
+    }
+    
+    .leaderboard-table td:nth-child(2) {
+      padding-left: 30px;
+    }
+  }
